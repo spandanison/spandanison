@@ -39,8 +39,10 @@ I'm **Nadnaps** — a hacker and AI developer from **Nepal** 🇳🇵. I love br
 ## 🌐 Socials
 
 <!-- Replace the # with your real URLs once ready -->
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/spandan_poudell/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/spandanpoudel.np/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/9745602901)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](#)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](#)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-spandanpoudel01%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:spandanpoudel01@gmail.com)
