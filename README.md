@@ -36,6 +36,9 @@ I'm **Nadnaps** — a hacker and AI developer from **Nepal** 🇳🇵. I love br
 ![Nadnaps's GitHub stats](https://github-readme-stats.vercel.app/api?username=spandanison&show_icons=true&title_color=38BDF8&text_color=e2e8f0&icon_color=FB923C&bg_color=0f172a&border_color=38BDF8&hide_border=false)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=spandanison&layout=compact&title_color=38BDF8&text_color=e2e8f0&bg_color=0f172a&border_color=38BDF8&hide_border=false)
 
+## 🔥 Streak Stats
+
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=spandanison&background=0f172a&ring=38BDF8&fire=FB923C&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=94a3b8&hide_border=false&border=38BDF8)
 
 ## 📊 Contribution Activity
 
