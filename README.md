@@ -2,7 +2,7 @@
 
 # Nadnaps
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00FF88&center=true&vCenter=true&width=720&lines=Hacker+%C2%B7+AI+Developer+%C2%B7+Nepal;The+world+is+never+conquered;by+people+who+never+fail" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hacker+%C2%B7+AI+Developer+%C2%B7+Nepal;The+world+is+never+conquered;by+people+who+never+fail" alt="Typing SVG" />
 
 </div>
 
@@ -33,9 +33,14 @@ I'm **Nadnaps** — a hacker and AI developer from **Nepal** 🇳🇵. I love br
 
 ## 📊 GitHub Stats
 
-![Nadnaps's GitHub stats](https://github-readme-stats.vercel.app/api?username=spandanison&show_icons=true&theme=radical&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=spandanison&layout=compact&theme=radical&hide_border=true)
+![Nadnaps's GitHub stats](https://github-readme-stats.vercel.app/api?username=spandanison&show_icons=true&title_color=38BDF8&text_color=e2e8f0&icon_color=FB923C&bg_color=0f172a&border_color=38BDF8&hide_border=false)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=spandanison&layout=compact&title_color=38BDF8&text_color=e2e8f0&bg_color=0f172a&border_color=38BDF8&hide_border=false)
 
+
+## 📊 Contribution Activity
+
+<!-- animated contribution graph in skyblue & orange -->
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=spandanison&bg_color=0f172a&color=38BDF8&line=38BDF8&point=FB923C&area=true&area_color=FB923C&title_color=FB923C&hide_border=false&border_color=38BDF8)
 ## 🌐 Socials
 
 <!-- Replace the # with your real URLs once ready -->
@@ -50,5 +55,5 @@ I'm **Nadnaps** — a hacker and AI developer from **Nepal** 🇳🇵. I love br
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=spandanison&color=00ff88&style=flat-square&label=Profile+Views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=spandanison&color=38BDF8&style=flat-square&label=Profile+Views" alt="Profile views" />
 </div>
